@@ -1,0 +1,271 @@
+.about_container {
+  --img-base-size: 1rem;
+  --stat-img-size: 150px;
+  min-height: 100vh;
+  /* background-color: #eeeeee; */
+  background: linear-gradient(to bottom, #ffffff 0%, #eeeeee 100%);
+  padding: 8rem;
+}
+
+.about_main_title {
+  font-family: Inter;
+  text-transform: uppercase;
+  font-weight: 900;
+  font-size: 2.5rem;
+  margin-bottom: 3rem;
+}
+
+.about_container img {
+  width: var(--img-base-size);
+}
+
+.about_stats_container {
+  /* display: flex;
+  align-items: center;
+  gap: 1rem; */
+  margin: 1.5rem 0;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1rem;
+}
+
+.about_reach {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background-color: #fff;
+  padding: 1rem;
+  gap: 1rem;
+  border-radius: 1rem;
+}
+
+.about_reach img {
+  width: var(--stat-img-size);
+}
+
+.about_reach div {
+  padding-top: 1rem;
+  padding-left: 0.5rem;
+}
+
+.about_reach h4 {
+  font-family: Inter;
+  font-size: 1.3rem;
+  margin-bottom: 1rem;
+}
+
+.about_reach p {
+  font-family: Inter;
+  font-weight: 300;
+  font-size: 0.9rem;
+}
+
+.about_clients_number {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background-color: #fff;
+  padding: 1.5rem 1rem;
+  gap: 1rem;
+  border-radius: 1rem;
+}
+
+.about_clients_number img {
+  width: var(--stat-img-size);
+}
+
+.individual_clients_num_img {
+  transform: rotate(-20deg);
+}
+
+.happy_clients_box {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 1rem;
+}
+
+.happy_title {
+  font-size: 0.8rem;
+  font-family: Inter;
+  /* background-color: red; */
+  transform: translateX(-20px);
+}
+
+.people_circles {
+  display: flex;
+  /* margin-bottom: 1rem; */
+}
+
+.people_circles div {
+  /* background-color: red; */
+  border: 2px solid #fff;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+}
+
+.people_circle2 {
+  transform: translateX(-15px);
+}
+
+.people_circle3 {
+  transform: translateX(-30px);
+}
+
+.happy_details h4 {
+  font-family: Inter;
+  margin-bottom: 0.7rem;
+}
+
+.happy_details p {
+  font-family: Inter;
+  font-weight: 300;
+  font-size: 0.9rem;
+}
+
+.about_privacy {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background-color: #fff;
+  padding: 1.5rem 1rem;
+  gap: 1rem;
+  border-radius: 1rem;
+}
+
+.people_circle1,
+.people_circle2,
+.people_circle3 {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.people_circle1 img,
+.people_circle2 img,
+.people_circle3 img {
+  width: 50px;
+}
+
+.about_privacy img {
+  width: var(--stat-img-size);
+  transform: translate(35px, -30px);
+}
+
+.about_privacy h4 {
+  font-family: Inter;
+  margin-bottom: 0.7rem;
+}
+
+.about_privacy p {
+  font-family: Inter;
+  font-weight: 300;
+  font-size: 0.9rem;
+}
+
+/* ABOUT SECOND SECTION */
+
+.about_second_section {
+  display: flex;
+  gap: 3rem;
+  margin-top: 8rem;
+}
+
+.about_second_section div {
+  flex: 1;
+}
+
+.accuracy_tag {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #d9d9d9;
+  border-radius: 100vw;
+  width: 150px;
+  padding: 6px 8px;
+}
+
+.accuracy_tag p {
+  font-weight: 600;
+  font-size: 0.8rem;
+}
+
+.accuracy_tag img {
+  max-width: 25px;
+}
+
+.about_accuracy_title {
+  margin-top: 1rem;
+  margin-bottom: 2rem;
+  font-family: Inter;
+  font-size: 3rem;
+}
+
+.about_accuracy_title span {
+  color: #4400ff;
+}
+
+.about_accuracy_subtitle {
+  font-family: Inter;
+  font-weight: 300;
+  margin-bottom: 2rem;
+}
+
+.about_machine {
+  display: flex;
+  background-color: #003cff;
+  grid-area: 1rem;
+  align-items: center;
+  border-radius: 12px;
+}
+
+.machine_img_box {
+  background-color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 12px;
+}
+
+.consultancy_social_media {
+  display: flex;
+  align-content: center;
+}
+
+.book_consultancy {
+  background-color: #fff;
+  border-radius: 12px;
+}
+
+.book_consultancy button {
+  background-color: #0062ff;
+  border-radius: 6px;
+  color: #fff;
+}
+
+.about_social_media_box {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.social_media_details_box {
+  background-color: #fff;
+  border-radius: 12px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.social_media_icon_box {
+  background-color: #ededed;
+  border-radius: 50%;
+  width: 200px;
+  height: 200px;
+}
+
+.social_media_icon_box img {
+  width: 100px;
+}

@@ -1,0 +1,154 @@
+.banner_container {
+  position: relative;
+}
+
+.banner_img {
+  width: 100%;
+  height: 100vh;
+  object-fit: cover;
+}
+
+.banner_infor {
+  background-color: rgba(0, 0, 0, 0.547);
+  color: #fff;
+  position: absolute;
+  top: 0;
+  right: 0;
+  left: 0;
+  bottom: 0;
+  padding-top: 10rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: center;
+}
+
+.banner_title {
+  text-align: center;
+  font-family: Inter;
+  font-size: 2rem;
+  margin-bottom: 1rem;
+}
+
+.banner_subtitle {
+  max-width: 700px;
+  text-align: center;
+}
+
+.cta_btn {
+  border: none;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 200px;
+  border-radius: 100vw;
+  padding: 8px;
+  margin-top: 2rem;
+  background-color: #0427f3;
+  transition: all 200ms ease-in;
+  cursor: pointer;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-55%, -50%);
+  z-index: 100;
+}
+
+.cta_btn:hover {
+  scale: 1.02;
+}
+
+.btn_img_box {
+  background-color: #fff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+}
+
+.cta_btn img {
+  width: 25px;
+}
+
+.cta_btn p {
+  text-transform: uppercase;
+  font-weight: 600;
+  margin-left: 12px;
+  color: #fff;
+}
+
+.img_prop {
+  width: 100%;
+  position: absolute;
+  bottom: 0;
+  /* transform: translateY(2rem); */
+}
+
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1rem 12rem;
+  position: absolute;
+  background-color: #fff;
+  z-index: 200;
+  width: 100%;
+}
+
+.logo {
+  max-width: 150px;
+}
+
+.nav_links {
+  display: flex;
+  align-items: center;
+  gap: 2.5rem;
+}
+
+.nav_links li {
+  list-style: none;
+  text-decoration: none;
+}
+
+.nav_links li a {
+  text-decoration: none;
+  color: rgb(43, 43, 43);
+  font-family: Poppins;
+  font-size: 0.9rem;
+  border-bottom: 5px solid transparent;
+  width: 70px;
+  display: block;
+  transition: all 300ms ease-in;
+}
+
+.nav_links li a:hover {
+  border-color: #0427f3;
+  color: #0427f3;
+}
+
+.nav_cta {
+  border: none;
+  /* background-color: #0427f3; */
+  background-color: transparent;
+  /* color: #fff; */
+  color: gray;
+  padding: 8px;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  border-radius: 12px;
+  padding: 6px 12px;
+  cursor: pointer;
+}
+
+.nav_cta img {
+  max-width: 35px;
+}
+
+.nav_cta:hover {
+  color: #0427f3;
+  text-decoration: underline;
+}
