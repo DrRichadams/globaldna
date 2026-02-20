@@ -1,0 +1,119 @@
+.services_container {
+  background: linear-gradient(to bottom, #eeeeee 0%, #444696 100%);
+  min-height: 100vh;
+  padding: 1rem 8rem;
+  padding-bottom: 8rem;
+}
+
+.services_main_title {
+  font-family: Inter;
+  font-size: 2.5rem;
+  margin-top: 2rem;
+}
+
+.services_listing {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 3rem;
+  margin-top: 4rem;
+}
+
+.service_container {
+  min-height: 350px;
+  position: relative;
+}
+
+.service_inner_container {
+  background-color: #efefef;
+  box-shadow: 2px 2px 8px rgba(0, 0, 0, 0.168);
+  height: 100%;
+  border-radius: 1rem;
+  padding: 1rem;
+  position: relative;
+  z-index: 200;
+}
+
+.service_accent1,
+.service_accent2 {
+  --side-size: 150px;
+  background-color: #260afc51;
+  width: var(--side-size);
+  height: var(--side-size);
+  border-radius: 1rem;
+  position: absolute;
+}
+
+.service_accent1 {
+  top: -5px;
+  right: -5px;
+}
+
+.service_accent2 {
+  bottom: -5px;
+  left: -5px;
+}
+
+.service_details_box {
+  position: absolute;
+  z-index: 200;
+}
+
+.service_cta {
+  --btn-size: 50px;
+  position: absolute;
+  bottom: 12px;
+  right: 12px;
+  height: var(--btn-size);
+  width: var(--btn-size);
+  border-radius: 50%;
+  border: none;
+  background-color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 3px 3px 12px rgba(43, 43, 43, 0.321);
+  transition: all 300ms ease-in;
+  cursor: pointer;
+}
+
+.service_cta:hover {
+  transform: rotate(45deg);
+}
+
+.service_cta img {
+  width: 25px;
+}
+
+.service_icon {
+  font-size: 2rem;
+}
+
+.service_title {
+  font-family: Inter;
+  font-size: 1rem;
+  font-weight: 600;
+  margin-top: 1rem;
+}
+
+.service_description {
+  font-family: Inter;
+  font-weight: 300;
+  font-size: 0.85rem;
+  margin-top: 0.4rem;
+}
+
+.subservice_box {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  margin-top: 0.5rem;
+}
+
+.subservice_box img {
+  width: 25px;
+}
+
+.subservice_box p {
+  font-family: Inter;
+  font-size: 0.8rem;
+}

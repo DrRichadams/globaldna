@@ -1,0 +1,91 @@
+{
+  "services": [
+    {
+      "title": "Paternity DNA Testing",
+      "icon": "🧬",
+      "description": "Accurate and reliable paternity testing services.",
+      "subServices": [
+        {
+          "title": "Peace of Mind Paternity Test",
+          "description": "Confidential and discreet testing between alleged father and child. No court documentation required."
+        },
+        {
+          "title": "Legal Paternity Test",
+          "description": "Court-admissible results for child support, custody disputes, and inheritance cases. Includes strict chain of custody."
+        },
+        {
+          "title": "Pre-Natal Paternity Test",
+          "description": "Safe and non-invasive testing during pregnancy from as early as 7 weeks gestation. Available as Legal or Peace of Mind test."
+        }
+      ]
+    },
+    {
+      "title": "Maternity DNA Testing",
+      "icon": "👶",
+      "description": "Definitive answers when maternity is in question.",
+      "subServices": []
+    },
+    {
+      "title": "Immigration DNA Testing",
+      "icon": "✈️",
+      "description": "Biological relationship verification for immigration and visa applications.",
+      "subServices": []
+    },
+    {
+      "title": "Relationship / Kinship DNA Testing",
+      "icon": "👨‍👩‍👧",
+      "description": "DNA testing to establish biological relationships when a parent is unavailable.",
+      "subServices": [
+        {
+          "title": "Siblingship DNA Test",
+          "description": "Determines whether individuals are full siblings, half siblings, or unrelated."
+        },
+        {
+          "title": "Avuncular DNA Test (Uncle/Aunt)",
+          "description": "Establishes biological relationship between an aunt or uncle and a niece or nephew."
+        },
+        {
+          "title": "Grandparent DNA Test",
+          "description": "Establishes biological relationship between grandparents and grandchild when the alleged parent is unavailable."
+        }
+      ]
+    },
+    {
+      "title": "Forensic DNA Testing",
+      "icon": "🔬",
+      "description": "Advanced DNA analysis from non-standard samples such as hair, blood, bones, nail clippings, and personal items.",
+      "subServices": []
+    },
+    {
+      "title": "Infidelity DNA Testing",
+      "icon": "🕵️",
+      "description": "Forensic screening of suspicious biological samples to detect possible infidelity.",
+      "subServices": []
+    },
+    {
+      "title": "Health & Lifestyle DNA Testing",
+      "icon": "❤️",
+      "description": "Genetic insights to improve health, skincare, weight management, and ancestry understanding.",
+      "subServices": [
+        {
+          "title": "Skin Analysis DNA Test",
+          "description": "Personalized genetic insight into wrinkles, sun protection, skin sensitivity, elasticity, pigmentation, and antioxidants."
+        },
+        {
+          "title": "Health Weight DNA Test",
+          "description": "Personalized nutrition and fitness recommendations based on genetic profile."
+        },
+        {
+          "title": "GPS Ancestry DNA Test",
+          "description": "Pinpoints ancestral origins using Geographical Population Structure technology."
+        }
+      ]
+    },
+    {
+      "title": "Hair Follicle Drug Test",
+      "icon": "🧪",
+      "description": "Detects drug use up to 90 days prior through hair sample analysis.",
+      "subServices": []
+    }
+  ]
+}
