@@ -1,0 +1,28 @@
+{
+  "testimonials": [
+    {
+      "name": "Tafadzwa M.",
+      "service": "Paternity DNA Test",
+      "rating": 5,
+      "testimonial": "I was nervous about doing the test, but the team made the whole process simple and confidential. The results were explained clearly, and everything was handled professionally. It gave me the peace of mind I truly needed.",
+      "location": "Glenview",
+      "img": "/images/about/man1.jpg"
+    },
+    {
+      "name": "Rumbidzai N.",
+      "service": "Immigration DNA Test",
+      "rating": 3,
+      "testimonial": "We needed DNA proof for our immigration process, and Global DNA guided us every step of the way. The process was smooth, and the results were delivered on time. It helped reunite our family abroad, and for that we are grateful.",
+      "location": "Kuwadzana",
+      "img": "/images/about/man2.jpg"
+    },
+    {
+      "name": "Kudzai T.",
+      "service": "Health Weight DNA Test",
+      "rating": 4,
+      "testimonial": "I did the Health Weight DNA test because I was struggling to lose weight despite trying different diets. The personalized recommendations helped me understand my body better. It wasn’t guesswork anymore, it finally made sense.",
+      "location": "Waterfalls",
+      "img": "/images/about/man3.jpg"
+    }
+  ]
+}

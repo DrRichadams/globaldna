@@ -1,0 +1,75 @@
+.foundation_section {
+  position: relative;
+  min-height: 100vh;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: white;
+}
+
+.video_container {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 120%;
+  z-index: 1;
+  transition: transform 0.1s linear;
+
+  will-change: transform;
+  transform: translateZ(0);
+  backface-visibility: hidden;
+}
+
+.video {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+
+  will-change: transform;
+  transform: translateZ(0);
+}
+
+.overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.677);
+  z-index: 2;
+}
+
+.foundation_container {
+  position: relative;
+  z-index: 3;
+  max-width: 800px;
+  padding: 20px;
+}
+
+.foundation_container h3 {
+  font-size: 40px;
+  margin-bottom: 20px;
+}
+
+.foundation_container p {
+  font-family: Inter;
+  font-weight: 300;
+  font-size: 18px;
+  margin-bottom: 30px;
+  line-height: 1.6;
+}
+
+.foundation_container button {
+  padding: 12px 28px;
+  font-size: 16px;
+  border: none;
+  border-radius: 30px;
+  background-color: #0070f3;
+  color: white;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.foundation_container button:hover {
+  background-color: #0059c1;
+}
