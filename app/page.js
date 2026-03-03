@@ -6,6 +6,7 @@ import Services from "./comps/services/services";
 import Faq from "./comps/faq/faq";
 import Testimonials from "./comps/testimonials/testimonials";
 import Foundation from "./comps/tmfoundation/foundation";
+import Contact from "./comps/contact/contact";
 
 export default function Home() {
   return (
@@ -16,6 +17,7 @@ export default function Home() {
       <Faq />
       <Testimonials />
       <Foundation />
+      <Contact />
       <div style={{ height: "100vh" }}></div>
     </div>
   );
