@@ -16,8 +16,8 @@ export default function Services() {
                 {service.description}
               </p>
               <div className={styles.sub_services_listing}>
-                {service.subServices.map((subservice) => (
-                  <div className={styles.subservice_box}>
+                {service.subServices.map((subservice, i) => (
+                  <div className={styles.subservice_box} key={i}>
                     <img src="/images/services/tic.png" alt="tick" />
                     <p>{subservice.title}</p>
                   </div>

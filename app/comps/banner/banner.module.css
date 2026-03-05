@@ -110,17 +110,20 @@
 .nav_links li {
   list-style: none;
   text-decoration: none;
+  /* background-color: red; */
 }
 
 .nav_links li a {
   text-decoration: none;
   color: rgb(43, 43, 43);
-  font-family: Poppins;
+  font-family: Inter;
   font-size: 0.9rem;
   border-bottom: 5px solid transparent;
   width: 70px;
   display: block;
   transition: all 300ms ease-in;
+  /* background-color: red; */
+  text-align: center;
 }
 
 .nav_links li a:hover {

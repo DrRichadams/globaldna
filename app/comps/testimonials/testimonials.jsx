@@ -13,8 +13,8 @@ export default function Testimonials() {
         life-changing answers.
       </p>
       <div className={styles.testimonials_listing}>
-        {tests.map((test) => (
-          <div className={styles.testimonial_box}>
+        {tests.map((test, i) => (
+          <div className={styles.testimonial_box} key={i}>
             <div className={styles.client_box}>
               <div className={styles.client_img_box}>
                 <img src={test.img} alt="profile" />

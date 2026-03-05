@@ -8,6 +8,7 @@ import Testimonials from "./comps/testimonials/testimonials";
 import Foundation from "./comps/tmfoundation/foundation";
 import Contact from "./comps/contact/contact";
 import Newsletter from "./comps/newsletter/news";
+import Footer from "./comps/footer/footer";
 
 export default function Home() {
   return (
@@ -20,7 +21,8 @@ export default function Home() {
       <Foundation />
       <Contact />
       <Newsletter />
-      <div style={{ height: "100vh" }}></div>
+      <Footer />
+      {/* <div style={{ height: "100vh" }}></div> */}
     </div>
   );
 }
