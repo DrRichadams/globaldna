@@ -71,13 +71,16 @@ export default function Footer() {
           <div className={styles.sect}>
             <h4>Contact Details</h4>
             <p>
-              <span>Email:</span> info@globaldnaint.com
+              <span>Email:</span> <br />
+              info@globaldnaint.com
             </p>
             <p>
-              <span>Phone:</span> +263 77 574 0040
+              <span>Phone:</span> <br />
+              +263 77 574 0040
             </p>
             <p>
-              <span>Address:</span> 201 Samora Machel Avenue, Eastlea
+              <span>Address:</span> <br />
+              201 Samora Machel Avenue, Eastlea
             </p>
           </div>
         </div>

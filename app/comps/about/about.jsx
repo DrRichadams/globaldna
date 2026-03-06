@@ -5,7 +5,8 @@ export default function About() {
     <div className={styles.about_container}>
       <h3 className={styles.about_main_title}>About Us</h3>
       <div className={styles.about_stats_container}>
-        <div className={styles.about_reach}>
+        <div className={`${styles.common_abouts} ${styles.about_reach}`}>
+          <img src="/images/about/black-earth.png" alt="icon" />
           <div>
             <h4>
               Our reach
@@ -13,15 +14,16 @@ export default function About() {
             </h4>
             <p>We are in most African countries and beyond</p>
           </div>
-          <img src="/images/about/black-earth.png" alt="icon" />
         </div>
-        <div className={styles.about_clients_number}>
+        <div
+          className={`${styles.common_abouts} ${styles.about_clients_number}`}
+        >
           <img
             src="/images/about/dna-tree.png"
             alt="icon"
             className={styles.individual_clients_num_img}
           />
-          <div>
+          <div className={styles.happy_main_container}>
             <div className={styles.happy_clients_box}>
               <div className={styles.people_circles}>
                 <div className={styles.people_circle1}>
@@ -42,12 +44,12 @@ export default function About() {
             </div>
           </div>
         </div>
-        <div className={styles.about_privacy}>
+        <div className={`${styles.common_abouts} ${styles.about_privacy}`}>
+          <img src="/images/about/dna-privacy.png" alt="icon" />
           <div>
             <h4>Privacy and Confidentiality</h4>
             <p>We are very strict with the privacy of our clients</p>
           </div>
-          <img src="/images/about/black-blue-dna.png" alt="icon" />
         </div>
       </div>
       <div className={styles.about_second_section}>

@@ -4,7 +4,7 @@
   min-height: 100vh;
   /* background-color: #eeeeee; */
   background: linear-gradient(to bottom, #ffffff 0%, #eeeeee 100%);
-  padding: 8rem;
+  padding: 6rem 4rem;
 }
 
 .about_main_title {
@@ -15,67 +15,18 @@
   margin-bottom: 3rem;
 }
 
-.about_container img {
+/* .about_container img {
   width: var(--img-base-size);
-}
-
-.about_stats_container {
-  /* display: flex;
-  align-items: center;
-  gap: 1rem; */
-  margin: 1.5rem 0;
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 1rem;
-}
-
-.about_reach {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  background-color: #fff;
-  padding: 1rem;
-  gap: 1rem;
-  border-radius: 1rem;
-}
-
-.about_reach img {
-  width: var(--stat-img-size);
-}
-
-.about_reach div {
-  padding-top: 1rem;
-  padding-left: 0.5rem;
-}
-
-.about_reach h4 {
-  font-family: Inter;
-  font-size: 1.3rem;
-  margin-bottom: 1rem;
-}
-
-.about_reach p {
-  font-family: Inter;
-  font-weight: 300;
-  font-size: 0.9rem;
-}
-
-.about_clients_number {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  background-color: #fff;
-  padding: 1.5rem 1rem;
-  gap: 1rem;
-  border-radius: 1rem;
-}
-
-.about_clients_number img {
-  width: var(--stat-img-size);
-}
+} */
 
 .individual_clients_num_img {
   transform: rotate(-20deg);
+}
+
+.happy_main_container {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
 }
 
 .happy_clients_box {
@@ -124,16 +75,6 @@
   font-size: 0.9rem;
 }
 
-.about_privacy {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  background-color: #fff;
-  padding: 1.5rem 1rem;
-  gap: 1rem;
-  border-radius: 1rem;
-}
-
 .people_circle1,
 .people_circle2,
 .people_circle3 {
@@ -147,22 +88,6 @@
 .people_circle2 img,
 .people_circle3 img {
   width: 50px;
-}
-
-.about_privacy img {
-  width: var(--stat-img-size);
-  transform: translate(35px, -30px);
-}
-
-.about_privacy h4 {
-  font-family: Inter;
-  margin-bottom: 0.7rem;
-}
-
-.about_privacy p {
-  font-family: Inter;
-  font-weight: 300;
-  font-size: 0.9rem;
 }
 
 /* ABOUT SECOND SECTION */
@@ -374,4 +299,124 @@
   /* color: #003cff; */
   font-family: Inter;
   font-size: 0.85rem;
+}
+
+.about_stats_container {
+  /* background-color: blue; */
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 1rem;
+  justify-content: center;
+  align-items: center;
+}
+
+.common_abouts {
+  background-color: #fff;
+  height: 100%;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  padding: 1rem;
+  border-radius: 12px;
+}
+
+.common_abouts img {
+  width: 200px;
+}
+
+@media (max-width: 1406px) {
+  .common_abouts {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 3rem 1.5rem;
+  }
+}
+
+@media (max-width: 1345px) {
+  .about_container {
+    --img-base-size: 1rem;
+    --stat-img-size: 150px;
+    min-height: 100vh;
+    padding: 4rem;
+  }
+}
+
+@media (max-width: 1260px) {
+  .about_second_section {
+    gap: 1rem;
+    margin-top: 8rem;
+  }
+
+  .consultancy_social_media {
+    display: flex;
+    align-content: center;
+    gap: 1rem;
+    flex-direction: column;
+  }
+}
+
+@media (max-width: 995px) {
+  .about_container {
+    /* padding: 8rem; */
+  }
+  .about_stats_container {
+    grid-template-columns: 1fr 1fr;
+    /* gap: 1rem;
+  justify-content: center;
+  align-items: center; */
+  }
+  .common_abouts {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 3rem 1.5rem;
+  }
+
+  .about_second_section {
+    flex-direction: column;
+    gap: 4rem;
+  }
+
+  .consultancy_social_media {
+    flex-direction: row;
+  }
+}
+
+@media (max-width: 780px) {
+  .about_container {
+    padding: 8rem;
+  }
+  .about_stats_container {
+    grid-template-columns: 1fr;
+    /* gap: 1rem;
+  justify-content: center;
+  align-items: center; */
+  }
+
+  .common_abouts {
+    flex-direction: row;
+    align-items: center;
+    padding: 1rem;
+    border-radius: 12px;
+  }
+
+  .consultancy_social_media {
+    flex-direction: column;
+  }
+}
+
+@media (max-width: 530px) {
+  .about_container {
+    padding: 3rem;
+  }
+
+  .common_abouts {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
+
+@media (max-width: 430px) {
+  .about_container {
+    padding: 0.5rem;
+  }
 }

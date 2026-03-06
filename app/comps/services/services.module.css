@@ -3,6 +3,7 @@
   min-height: 100vh;
   padding: 1rem 8rem;
   padding-bottom: 8rem;
+  padding-top: 8rem !important;
 }
 
 .services_main_title {
@@ -116,4 +117,43 @@
 .subservice_box p {
   font-family: Inter;
   font-size: 0.8rem;
+}
+
+@media (max-width: 1325px) {
+  .services_container {
+    padding: 1rem 3rem;
+  }
+}
+
+@media (max-width: 1151px) {
+  .services_container {
+    padding: 1rem 3rem;
+  }
+
+  .services_listing {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2rem;
+  }
+}
+
+@media (max-width: 835px) {
+  .services_container {
+    padding: 1rem 2rem;
+  }
+
+  .services_listing {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 2rem;
+  }
+}
+
+@media (max-width: 575px) {
+  .services_container {
+    padding: 1rem;
+  }
+
+  .services_listing {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+  }
 }
