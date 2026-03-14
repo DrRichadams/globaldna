@@ -26,12 +26,24 @@
 
 .service_inner_container {
   background-color: #efefef;
-  box-shadow: 2px 2px 8px rgba(0, 0, 0, 0.168);
+  box-shadow: 2px 2px 8px rgba(0, 0, 0, 0.308);
   height: 100%;
   border-radius: 1rem;
   padding: 1rem;
   position: relative;
   z-index: 200;
+  overflow: hidden;
+}
+
+.inner_inner_box {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 100;
+  background-color: rgba(0, 0, 0, 0.658);
+  padding: 1rem;
 }
 
 .service_accent1,
@@ -91,9 +103,11 @@
 
 .service_title {
   font-family: Inter;
+
   font-size: 1rem;
   font-weight: 600;
   margin-top: 1rem;
+  color: #fff;
 }
 
 .service_description {
@@ -101,6 +115,8 @@
   font-weight: 300;
   font-size: 0.85rem;
   margin-top: 0.4rem;
+  color: #fff;
+  line-height: 1.3rem;
 }
 
 .subservice_box {
@@ -117,6 +133,17 @@
 .subservice_box p {
   font-family: Inter;
   font-size: 0.8rem;
+  color: #fff;
+}
+
+.service_img {
+  width: 100%;
+  object-fit: fill;
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  right: 0;
+  left: 0;
 }
 
 @media (max-width: 1325px) {

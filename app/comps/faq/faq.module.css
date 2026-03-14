@@ -54,9 +54,11 @@
 }
 
 .answer_box {
-  background-color: rgb(20, 20, 20);
-  padding: 1rem;
-  display: none;
+  .answer_box {
+    background-color: rgb(20, 20, 20);
+    padding: 1rem;
+    overflow: hidden;
+  }
 }
 
 .answer_box p {

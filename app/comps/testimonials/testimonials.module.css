@@ -29,6 +29,15 @@
   border: 2px solid #260aff;
   border-radius: 12px;
   padding: 2rem 1rem;
+  transition:
+    transform 0.35s ease,
+    box-shadow 0.35s ease;
+  overflow: hidden;
+}
+
+.testimonial_box:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 15px 35px rgba(38, 10, 255, 0.15);
 }
 
 .client_box {
@@ -52,10 +61,20 @@
 
 .client_img_box img {
   width: 65px;
+  transition: transform 0.4s ease;
+}
+
+.testimonial_box:hover .client_img_box img {
+  transform: scale(1.08);
 }
 
 .star_img {
   width: 25px;
+  transition: transform 0.25s ease;
+}
+
+.testimonial_box:hover .star_img {
+  transform: scale(1.1);
 }
 
 .testimonial_text {

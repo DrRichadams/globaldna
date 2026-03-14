@@ -17,19 +17,22 @@
           "title": "Pre-Natal Paternity Test",
           "description": "Safe and non-invasive testing during pregnancy from as early as 7 weeks gestation. Available as Legal or Peace of Mind test."
         }
-      ]
+      ],
+      "service_img": "/images/services/paternity.jpg"
     },
     {
       "title": "Maternity DNA Testing",
       "icon": "👶",
       "description": "Definitive answers when maternity is in question.",
-      "subServices": []
+      "subServices": [],
+      "service_img": "/images/services/maternity.jpg"
     },
     {
       "title": "Immigration DNA Testing",
       "icon": "✈️",
       "description": "Biological relationship verification for immigration and visa applications.",
-      "subServices": []
+      "subServices": [],
+      "service_img": "/images/services/immigration.jpg"
     },
     {
       "title": "Relationship / Kinship DNA Testing",
@@ -48,19 +51,22 @@
           "title": "Grandparent DNA Test",
           "description": "Establishes biological relationship between grandparents and grandchild when the alleged parent is unavailable."
         }
-      ]
+      ],
+      "service_img": "/images/services/relationship.jpg"
     },
     {
       "title": "Forensic DNA Testing",
       "icon": "🔬",
       "description": "Advanced DNA analysis from non-standard samples such as hair, blood, bones, nail clippings, and personal items.",
-      "subServices": []
+      "subServices": [],
+      "service_img": "/images/services/forensic.jpg"
     },
     {
       "title": "Infidelity DNA Testing",
       "icon": "🕵️",
       "description": "Forensic screening of suspicious biological samples to detect possible infidelity.",
-      "subServices": []
+      "subServices": [],
+      "service_img": "/images/services/infidelity.jpg"
     },
     {
       "title": "Health & Lifestyle DNA Testing",
@@ -79,13 +85,15 @@
           "title": "GPS Ancestry DNA Test",
           "description": "Pinpoints ancestral origins using Geographical Population Structure technology."
         }
-      ]
+      ],
+      "service_img": "/images/services/healthy.jpg"
     },
     {
       "title": "Hair Follicle Drug Test",
       "icon": "🧪",
       "description": "Detects drug use up to 90 days prior through hair sample analysis.",
-      "subServices": []
+      "subServices": [],
+      "service_img": "/images/services/hair.jpg"
     }
   ]
 }
